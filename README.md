@@ -110,6 +110,16 @@ curl http://localhost:8000/pipelines/alerts
 
 ---
 
+## Live Integration
+
+This API is actively monitoring a real ELT pipeline: the [Pharma FDA FAERS pipeline](https://github.com/aadhyanagar08/pharma-pipeline-snowflake), which ingests adverse event data from the FDA FAERS dataset into Snowflake.
+
+- **Live health endpoint:** [https://etl-monitor-api.onrender.com/pipelines/1/health](https://etl-monitor-api.onrender.com/pipelines/1/health)
+
+Run data is logged automatically on every GitHub Actions push via [monitoring/etl_reporter.py](monitoring/etl_reporter.py), keeping the health record up to date without any manual intervention.
+
+---
+
 ## Running with Docker
 
 ```bash
